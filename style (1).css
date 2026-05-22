@@ -1,0 +1,286 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BODY */
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #dff0c4;
+    color: #000;
+}
+
+
+/* HERO */
+
+.hero{
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+
+    background-image: url('img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* ESCURECER IMAGEM */
+
+.overlay{
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.2);
+}
+
+
+/* TEXTO BANNER */
+
+.hero-content{
+    position: relative;
+    z-index: 2;
+
+    background-color: rgba(173,216,230,0.8);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    max-width: 700px;
+}
+
+
+.hero h1{
+    font-size: 5rem;
+    font-weight: 300;
+
+    margin-bottom: 20px;
+}
+
+
+.hero p{
+    font-size: 1.8rem;
+
+    margin-bottom: 30px;
+}
+
+
+/* BOTÃO */
+
+.btn{
+    text-decoration: none;
+
+    background-color: black;
+    color: white;
+
+    padding: 12px 30px;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+
+.btn:hover{
+    background-color: #333;
+}
+
+
+/* DESTINOS */
+
+.destinos{
+    padding: 80px 5%;
+
+    background-color: #dff0c4;
+}
+
+
+.destinos h2{
+    text-align: center;
+
+    font-size: 3rem;
+
+    margin-bottom: 50px;
+}
+
+
+/* CARDS */
+
+.cards{
+    display: flex;
+
+    gap: 30px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+
+.card{
+    width: 350px;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+}
+
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+
+/* IMAGENS */
+
+.card img{
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* CONTEÚDO DOS CARDS */
+
+.card-content{
+    padding: 25px;
+
+    text-align: center;
+}
+
+
+.card-content h3{
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+}
+
+
+.card-content p{
+    margin-bottom: 10px;
+
+    font-size: 1.1rem;
+}
+
+
+/* PREÇO */
+
+.preco{
+    color: green;
+
+    font-weight: bold;
+}
+
+
+/* CONTATO */
+
+.contato{
+    padding: 100px 5%;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+.contato-box{
+    background-color: #e5f5cf;
+
+    padding: 50px;
+
+    border-radius: 40px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    text-align: center;
+
+    max-width: 700px;
+}
+
+
+.contato-box h2{
+    font-size: 2.5rem;
+
+    margin-bottom: 30px;
+}
+
+
+.contato-box p{
+    font-size: 1.5rem;
+
+    margin-bottom: 10px;
+}
+
+
+/* FOOTER */
+
+footer{
+    background-color: black;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size: 3rem;
+    }
+
+    .hero p{
+        font-size: 1.3rem;
+    }
+
+    .hero-content{
+        width: 90%;
+    }
+
+    .destinos h2{
+        font-size: 2.2rem;
+    }
+
+    .card{
+        width: 100%;
+    }
+
+    .contato-box h2{
+        font-size: 2rem;
+    }
+
+    .contato-box p{
+        font-size: 1.2rem;
+    }
+
+}
+header{
+    background-color: rgb(71, 112, 152)
+}
